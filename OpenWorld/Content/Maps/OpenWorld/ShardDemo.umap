@@ -1,0 +1,18 @@
+# Placeholder for map file
+This is a placeholder for the OpenWorld demo map.
+The actual map should be created in Unreal Engine Editor.
+
+# Map Features:
+- Multiple shard boundaries
+- Layer separation zones
+- Player spawn points
+- Testing area for shard transfer
+- Layering system demonstration
+
+# To create the actual map:
+1. Open Unreal Engine Editor
+2. Create a new map
+3. Add the shard manager and layer manager actors
+4. Place spawn points
+5. Create shard boundary zones
+6. Save as ShardDemo.umap
