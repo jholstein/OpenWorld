@@ -223,9 +223,18 @@ OpenWorld is a complete Unreal Engine C++ framework for multiplayer first/third 
   - Hitpoints (Average of previous 4 skills)
   - Hunting (Gathering leather/meat, killing wildlife)
   - Logging (Cutting trees, making planks, processing logs)
-  - Magic (Using magic, studying scrolls)
+  - Magic → Split into:
+    - Black Magic (Using magic, studying scrolls)
+    - White Magic
+    - Blue Magic
+    - Red Magic
   - Masonry (Working stone, making bricks, building)
-  - Melee (Attacking, defending, wrestling)
+  - Melee → Split into:
+    - Melee (Attacking, wrestling)
+    - Dual Wield
+    - One Handed
+    - Shield
+    - Block (Defending)
   - Mining (Mining rocks, stone)
   - Runelore (Enchanting equipment, creating supplies)
   - Ranged (Hitting with bows, guns)

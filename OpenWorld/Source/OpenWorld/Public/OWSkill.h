@@ -13,6 +13,20 @@ class AOWPlayerState;
 UENUM(BlueprintType)
 enum class EOWSkillType : uint8
 {
+	// Combat Skills
+	Melee,
+	DualWield,
+	OneHanded,
+	Shield,
+	Block,
+	
+	// Magic Skills
+	BlackMagic,
+	WhiteMagic,
+	BlueMagic,
+	RedMagic,
+	
+	// Other Skills
 	Acrobatics,
 	Alchemy,
 	Carpentry,
@@ -23,9 +37,7 @@ enum class EOWSkillType : uint8
 	Hitpoints,
 	Hunting,
 	Logging,
-	Magic,
 	Masonry,
-	Melee,
 	Mining,
 	Runelore,
 	Ranged,

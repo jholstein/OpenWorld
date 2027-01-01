@@ -244,7 +244,7 @@ EOWSkillType AOWSkillActor::MapActionToSkill(EOWActionType ActionType) const
 
 	case EOWActionType::UsingMagic:
 	case EOWActionType::StudyingScrolls:
-		return EOWSkillType::Magic;
+		return EOWSkillType::BlackMagic;
 
 	case EOWActionType::WorkingWithStone:
 	case EOWActionType::MakingBricks:
@@ -252,9 +252,11 @@ EOWSkillType AOWSkillActor::MapActionToSkill(EOWActionType ActionType) const
 		return EOWSkillType::Masonry;
 
 	case EOWActionType::AttackingInMelee:
-	case EOWActionType::DefendingInMelee:
 	case EOWActionType::Wrestling:
 		return EOWSkillType::Melee;
+
+	case EOWActionType::DefendingInMelee:
+		return EOWSkillType::Block;
 
 	case EOWActionType::MiningRocks:
 	case EOWActionType::MiningStone:

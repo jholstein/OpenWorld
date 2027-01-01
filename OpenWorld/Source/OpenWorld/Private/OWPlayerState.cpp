@@ -148,7 +148,7 @@ void AOWPlayerState::PerformAction(EOWActionType ActionType)
 
 	case EOWActionType::UsingMagic:
 	case EOWActionType::StudyingScrolls:
-		SkillType = EOWSkillType::Magic;
+		SkillType = EOWSkillType::BlackMagic;
 		break;
 
 	case EOWActionType::WorkingWithStone:
@@ -158,9 +158,12 @@ void AOWPlayerState::PerformAction(EOWActionType ActionType)
 		break;
 
 	case EOWActionType::AttackingInMelee:
-	case EOWActionType::DefendingInMelee:
 	case EOWActionType::Wrestling:
 		SkillType = EOWSkillType::Melee;
+		break;
+
+	case EOWActionType::DefendingInMelee:
+		SkillType = EOWSkillType::Block;
 		break;
 
 	case EOWActionType::MiningRocks:
