@@ -4,10 +4,11 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/PlayerState.h"
+#include "OWSkill.h"
 #include "OWPlayerState.generated.h"
 
 UCLASS()
-class OPENWORLD_API AOWPlayerState : public APlayerState
+class OPENWORLD_API AOWPlayerState : public APlayerState, public IOWSkillInterface
 {
 	GENERATED_BODY()
 
@@ -57,6 +58,22 @@ public:
 	UFUNCTION(BlueprintCallable, BlueprintPure, Category = "PlayerInfo")
 	FString GetPlayerId() const { return PlayerId; }
 
+	// Skill interface implementation
+	UFUNCTION(BlueprintCallable, Category = "Skills")
+	virtual void AddSkillXP(EOWSkillType SkillType, float XP);
+
+	UFUNCTION(BlueprintCallable, Category = "Skills")
+	virtual void PerformAction(EOWActionType ActionType);
+
+	UFUNCTION(BlueprintCallable, BlueprintPure, Category = "Skills")
+	virtual int32 GetSkillLevel(EOWSkillType SkillType) const;
+
+	UFUNCTION(BlueprintCallable, BlueprintPure, Category = "Skills")
+	virtual TMap<EOWSkillType, FOWSkillData> GetSkillData() const;
+
+	UFUNCTION(BlueprintCallable, BlueprintPure, Category = "Skills")
+	virtual int32 CalculateHitpoints() const;
+
 protected:
 	// Shard and layer info
 	UPROPERTY(Replicated, BlueprintReadWrite, Category = "Shards")
@@ -81,4 +98,11 @@ protected:
 
 	UPROPERTY(Replicated, BlueprintReadWrite, Category = "PlayerInfo")
 	FString PlayerId;
+
+	// Skill data
+	UPROPERTY(ReplicatedUsing = OnRep_SkillData)
+	TMap<EOWSkillType, FOWSkillData> SkillData;
+
+	UFUNCTION()
+	virtual void OnRep_SkillData();
 };

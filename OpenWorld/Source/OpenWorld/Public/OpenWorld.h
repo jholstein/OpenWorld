@@ -14,3 +14,6 @@
 #include "OWGameMode.h"
 #include "OWUtils.h"
 #include "OWMeleeWeapon.h"
+#include "OWSkill.h"
+#include "OWSkillManager.h"
+#include "OWSkillUI.h"
