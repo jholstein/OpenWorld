@@ -1,0 +1,37 @@
+# Unreal Engine build artifacts
+Binaries/
+Intermediate/
+Saved/
+
+# Visual Studio
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Xcode
+*.xcodeproj
+*.xcworkspace
+*.pbxuser
+*.mode1v3
+*.mode2v3
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project specific
+*.user
+*.cache
+*.tmp
+*.log
+
+# Content that should not be committed
+Content/Maps/*.umap
+Content/Maps/*.uasset
+
+# Logs
+*.log
+logs/

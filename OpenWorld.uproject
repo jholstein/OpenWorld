@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.4",
+	"Category": "RPG",
+	"Description": "OpenWorld - Multiplayer FPS Framework with Shards and Layering",
+	"Modules": [
+		{
+			"Name": "OpenWorld",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "AdvancedSessionSettings",
+			"Enabled": false,
+			"TargetPlatform": "AllDesktop"
+		}
+	]
+}
