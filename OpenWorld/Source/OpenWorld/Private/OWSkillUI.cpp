@@ -64,14 +64,35 @@ void UOWSkillListWidget::UpdateSkillData(const TMap<EOWSkillType, FOWSkillData>&
 		case EOWSkillType::Logging:
 			WidgetData.SkillName = TEXT("Logging");
 			break;
-		case EOWSkillType::Magic:
-			WidgetData.SkillName = TEXT("Magic");
+		case EOWSkillType::BlackMagic:
+			WidgetData.SkillName = TEXT("Black Magic");
+			break;
+		case EOWSkillType::WhiteMagic:
+			WidgetData.SkillName = TEXT("White Magic");
+			break;
+		case EOWSkillType::BlueMagic:
+			WidgetData.SkillName = TEXT("Blue Magic");
+			break;
+		case EOWSkillType::RedMagic:
+			WidgetData.SkillName = TEXT("Red Magic");
 			break;
 		case EOWSkillType::Masonry:
 			WidgetData.SkillName = TEXT("Masonry");
 			break;
-		case EOWSkillType::Melee:
-			WidgetData.SkillName = TEXT("Melee");
+		case EOWSkillType::Grappling:
+			WidgetData.SkillName = TEXT("Grappling");
+			break;
+		case EOWSkillType::DualWield:
+			WidgetData.SkillName = TEXT("Dual Wield");
+			break;
+		case EOWSkillType::OneHanded:
+			WidgetData.SkillName = TEXT("One Handed");
+			break;
+		case EOWSkillType::TwoHanded:
+			WidgetData.SkillName = TEXT("Two Handed");
+			break;
+		case EOWSkillType::Block:
+			WidgetData.SkillName = TEXT("Block");
 			break;
 		case EOWSkillType::Mining:
 			WidgetData.SkillName = TEXT("Mining");
@@ -156,14 +177,35 @@ void UOWPlayerSkillHUD::UpdateSkillDisplay(const TMap<EOWSkillType, FOWSkillData
 		case EOWSkillType::Logging:
 			WidgetData.SkillName = TEXT("Logging");
 			break;
-		case EOWSkillType::Magic:
-			WidgetData.SkillName = TEXT("Magic");
+		case EOWSkillType::BlackMagic:
+			WidgetData.SkillName = TEXT("Black Magic");
+			break;
+		case EOWSkillType::WhiteMagic:
+			WidgetData.SkillName = TEXT("White Magic");
+			break;
+		case EOWSkillType::BlueMagic:
+			WidgetData.SkillName = TEXT("Blue Magic");
+			break;
+		case EOWSkillType::RedMagic:
+			WidgetData.SkillName = TEXT("Red Magic");
 			break;
 		case EOWSkillType::Masonry:
 			WidgetData.SkillName = TEXT("Masonry");
 			break;
-		case EOWSkillType::Melee:
-			WidgetData.SkillName = TEXT("Melee");
+		case EOWSkillType::Grappling:
+			WidgetData.SkillName = TEXT("Grappling");
+			break;
+		case EOWSkillType::DualWield:
+			WidgetData.SkillName = TEXT("Dual Wield");
+			break;
+		case EOWSkillType::OneHanded:
+			WidgetData.SkillName = TEXT("One Handed");
+			break;
+		case EOWSkillType::TwoHanded:
+			WidgetData.SkillName = TEXT("Two Handed");
+			break;
+		case EOWSkillType::Block:
+			WidgetData.SkillName = TEXT("Block");
 			break;
 		case EOWSkillType::Mining:
 			WidgetData.SkillName = TEXT("Mining");

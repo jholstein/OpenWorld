@@ -258,6 +258,9 @@ EOWSkillType AOWSkillActor::MapActionToSkill(EOWActionType ActionType) const
 	case EOWActionType::DefendingInMelee:
 		return EOWSkillType::Block;
 
+	case EOWActionType::UsingTwoHanded:
+		return EOWSkillType::TwoHanded;
+
 	case EOWActionType::MiningRocks:
 	case EOWActionType::MiningStone:
 		return EOWSkillType::Mining;

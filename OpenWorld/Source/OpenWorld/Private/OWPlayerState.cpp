@@ -166,6 +166,10 @@ void AOWPlayerState::PerformAction(EOWActionType ActionType)
 		SkillType = EOWSkillType::Block;
 		break;
 
+	case EOWActionType::UsingTwoHanded:
+		SkillType = EOWSkillType::TwoHanded;
+		break;
+
 	case EOWActionType::MiningRocks:
 	case EOWActionType::MiningStone:
 		SkillType = EOWSkillType::Mining;

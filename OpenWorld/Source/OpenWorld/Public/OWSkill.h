@@ -17,6 +17,7 @@ enum class EOWSkillType : uint8
 	Grappling,
 	DualWield,
 	OneHanded,
+	TwoHanded,
 	Block,
 	
 	// Magic Skills
