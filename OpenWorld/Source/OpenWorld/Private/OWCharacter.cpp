@@ -2,11 +2,14 @@
 
 #include "OWCharacter.h"
 #include "OWProjectile.h"
+#include "OWMeleeWeapon.h"
 #include "Camera/CameraComponent.h"
 #include "Components/CapsuleComponent.h"
 #include "Components/InputComponent.h"
 #include "GameFramework/InputSettings.h"
 #include "Kismet/GameplayStatics.h"
+#include "Kismet/KismetSystemLibrary.h"
+#include "DrawDebugHelpers.h"
 #include "Net/UnrealNetwork.h"
 #include "TimerManager.h"
 
@@ -72,6 +75,10 @@ void AOWCharacter::SetupPlayerInputComponent(UInputComponent* PlayerInputCompone
 	// Shooting bindings
 	PlayerInputComponent->BindAction("Fire", IE_Pressed, this, &AOWCharacter::StartFire);
 	PlayerInputComponent->BindAction("Fire", IE_Released, this, &AOWCharacter::StopFire);
+
+	// Melee bindings
+	PlayerInputComponent->BindAction("Melee", IE_Pressed, this, &AOWCharacter::StartMeleeAttack);
+	PlayerInputComponent->BindAction("Melee", IE_Released, this, &AOWCharacter::StopMeleeAttack);
 }
 
 // Jump action
@@ -168,4 +175,34 @@ void AOWCharacter::LookUp(float Value)
 void AOWCharacter::Turn(float Value)
 {
 	AddControllerYawInput(Value);
+}
+
+// Melee attack
+void AOWCharacter::MeleeAttack()
+{
+	// Get current weapon (if any)
+	TArray<AOWWeapon*> Weapons;
+	GetComponents<AOWWeapon>(Weapons);
+
+	for (AOWWeapon* Weapon : Weapons)
+	{
+		AOWMeleeWeapon* MeleeWeapon = Cast<AOWMeleeWeapon>(Weapon);
+		if (MeleeWeapon)
+		{
+			MeleeWeapon->MeleeAttack();
+		}
+	}
+}
+
+// Start melee attack
+void AOWCharacter::StartMeleeAttack()
+{
+	MeleeAttack();
+}
+
+// Stop melee attack
+void AOWCharacter::StopMeleeAttack()
+{
+	// Stop any ongoing swing
+	GetWorldTimerManager().ClearTimer(MeleeTimerHandle);
 }

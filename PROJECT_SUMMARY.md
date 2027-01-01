@@ -12,9 +12,9 @@ OpenWorld is a complete Unreal Engine C++ framework for multiplayer first/third 
 ### Source Files
 
 #### Core Module (OpenWorld)
-- **Public Headers (11 files)**
+- **Public Headers (12 files)**
   - `OpenWorld.h` - Module main header
-  - `OWCharacter.h` - Player character with movement/shooting
+  - `OWCharacter.h` - Player character with movement/shooting/melee
   - `OWPlayerController.h` - Player controller with shard/layer tracking
   - `OWPlayerState.h` - Player state management
   - `OWShardManager.h` - Shard management system
@@ -24,8 +24,9 @@ OpenWorld is a complete Unreal Engine C++ framework for multiplayer first/third 
   - `OWProjectile.h` - Projectile physics
   - `OWGameMode.h` - Game mode implementation
   - `OWUtils.h` - Utility functions
+  - `OWMeleeWeapon.h` - Melee weapon system
 
-- **Private Implementations (11 files)**
+- **Private Implementations (12 files)**
   - `OpenWorld.cpp` - Module implementation
   - `OWCharacter.cpp` - Character implementation
   - `OWPlayerController.cpp` - Player controller implementation
@@ -37,6 +38,7 @@ OpenWorld is a complete Unreal Engine C++ framework for multiplayer first/third 
   - `OWProjectile.cpp` - Projectile implementation
   - `OWGameMode.cpp` - Game mode implementation
   - `OWUtils.cpp` - Utility functions
+  - `OWMeleeWeapon.cpp` - Melee weapon implementation
 
 #### Editor Module (OpenWorldEditor)
 - Build configuration for editor-specific functionality
@@ -62,10 +64,17 @@ OpenWorld is a complete Unreal Engine C++ framework for multiplayer first/third 
 ### 3. Character System
 - **Movement**: Running, jumping, and camera control
 - **Shooting**: Weapon firing with projectile physics
+- **Melee Combat**: Melee attacks with range and damage
 - **Camera**: FPS/TPS camera system
 - **Input**: Responsive movement controls
 
-### 4. Networking
+### 4. Melee Combat System
+- **Melee Attack**: Configurable range and damage
+- **Swing Timing**: Animation duration control
+- **Cooldown System**: Prevent spam attacks
+- **Hit Detection**: Sphere sweep for enemy detection
+
+### 5. Networking
 - **Server Authority**: All operations server-authoritative
 - **Replication**: Proper property replication for networked objects
 - **Latency Handling**: Client prediction and server reconciliation
@@ -107,6 +116,13 @@ OpenWorld is a complete Unreal Engine C++ framework for multiplayer first/third 
 - Damage application
 - Range management
 - Lifespan handling
+
+### Melee Weapon (AOWMeleeWeapon)
+- Melee attack with configurable range
+- Damage application to enemies
+- Swing animation timing
+- Cooldown system
+- Hit detection
 
 ## Data Structures
 
@@ -183,6 +199,18 @@ PlayerController->RequestShardTransfer("1");
 ### Layer Management
 ```cpp
 LayerManager->UpdateLayerManagement(ShardId);
+```
+
+### Melee Attack
+```cpp
+// Perform melee attack
+Character->MeleeAttack();
+
+// Start melee attack (hold button)
+Character->StartMeleeAttack();
+
+// Stop melee attack
+Character->StopMeleeAttack();
 ```
 
 ## Scalability

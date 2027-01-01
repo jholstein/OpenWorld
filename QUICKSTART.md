@@ -79,6 +79,8 @@ LayerManager->UpdateLayerManagement(ShardId);
 - `JumpAction()` - Jump
 - `Shoot()` - Fire weapon
 - `StartFire()/StopFire()` - Auto-fire control
+- `MeleeAttack()` - Melee attack
+- `StartMeleeAttack()/StopMeleeAttack()` - Melee attack control
 
 ### AOWShardManager
 - `AddShard(ShardId, Name, Min, Max)` - Add shard
