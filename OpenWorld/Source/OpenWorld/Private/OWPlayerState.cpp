@@ -159,7 +159,7 @@ void AOWPlayerState::PerformAction(EOWActionType ActionType)
 
 	case EOWActionType::AttackingInMelee:
 	case EOWActionType::Wrestling:
-		SkillType = EOWSkillType::Melee;
+		SkillType = EOWSkillType::Grappling;
 		break;
 
 	case EOWActionType::DefendingInMelee:

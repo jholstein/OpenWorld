@@ -253,7 +253,7 @@ EOWSkillType AOWSkillActor::MapActionToSkill(EOWActionType ActionType) const
 
 	case EOWActionType::AttackingInMelee:
 	case EOWActionType::Wrestling:
-		return EOWSkillType::Melee;
+		return EOWSkillType::Grappling;
 
 	case EOWActionType::DefendingInMelee:
 		return EOWSkillType::Block;

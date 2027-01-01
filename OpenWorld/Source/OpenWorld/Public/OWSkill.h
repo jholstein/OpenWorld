@@ -14,10 +14,9 @@ UENUM(BlueprintType)
 enum class EOWSkillType : uint8
 {
 	// Combat Skills
-	Melee,
+	Grappling,
 	DualWield,
 	OneHanded,
-	Shield,
 	Block,
 	
 	// Magic Skills
