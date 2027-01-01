@@ -14,6 +14,7 @@ OpenWorld is a multiplayer first/third person shooter framework built for Unreal
 - Automatic layering for player density management
 - Character movement with jumping
 - Shooting mechanics with projectile system
+- Melee attack system
 - Player state management
 - Load balancing across shards and layers
 

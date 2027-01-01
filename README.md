@@ -9,6 +9,7 @@ OpenWorld is a Unreal Engine C++ framework for multiplayer first/third person sh
 - **Layering System** - Automatic player distribution across layers to prevent performance issues
 - **Character Movement** - Jumping, running, and camera control
 - **Combat System** - Shooting with projectile physics
+- **Melee Combat** - Melee attacks with configurable range and damage
 - **Player Management** - Shard and layer tracking per player
 
 ## Architecture

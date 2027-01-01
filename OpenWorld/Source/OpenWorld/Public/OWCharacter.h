@@ -38,8 +38,21 @@ public:
 	UFUNCTION(BlueprintCallable)
 	void StopFire();
 
+	// Melee functions
+	UFUNCTION(BlueprintCallable)
+	void MeleeAttack();
+
+	UFUNCTION(BlueprintCallable)
+	void StartMeleeAttack();
+
+	UFUNCTION(BlueprintCallable)
+	void StopMeleeAttack();
+
 	// Timer handles for firing
 	FTimerHandle FireTimerHandle;
+
+	// Timer handles for melee
+	FTimerHandle MeleeTimerHandle;
 
 	// Movement functions
 	UFUNCTION(BlueprintCallable)
